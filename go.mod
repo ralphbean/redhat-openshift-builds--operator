@@ -10,7 +10,7 @@ require (
 	github.com/onsi/gomega v1.33.1
 	github.com/openshift/service-ca-operator v0.0.0-20240621184327-1f7d6472fea3
 	github.com/shipwright-io/operator v0.13.0
-	github.com/tektoncd/operator v0.71.0
+	github.com/tektoncd/operator v0.77.0
 	k8s.io/api v0.29.7
 	k8s.io/apiextensions-apiserver v0.29.7
 	k8s.io/apimachinery v0.29.7
@@ -102,6 +102,6 @@ require (
 
 replace k8s.io/client-go => k8s.io/client-go v0.29.7
 
-replace github.com/tektoncd/operator => github.com/tektoncd/operator v0.71.0
+replace github.com/tektoncd/operator => github.com/tektoncd/operator v0.77.0
 
 replace sigs.k8s.io/controller-runtime/pkg/envtest/printer => sigs.k8s.io/controller-runtime v0.13.2
