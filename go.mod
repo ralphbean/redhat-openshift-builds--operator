@@ -9,7 +9,7 @@ require (
 	github.com/onsi/ginkgo/v2 v2.19.0
 	github.com/onsi/gomega v1.33.1
 	github.com/openshift/service-ca-operator v0.0.0-20240621184327-1f7d6472fea3
-	github.com/shipwright-io/operator v0.14.0
+	github.com/shipwright-io/operator v0.17.0
 	github.com/tektoncd/operator v0.74.0
 	k8s.io/api v0.30.8
 	k8s.io/apiextensions-apiserver v0.30.8
